@@ -1,6 +1,51 @@
 {
-"updated": "2026-11-29T03:53Z",
+"updated": "2026-11-30T04:26Z",
 "reports": [
+{
+"first": "John W",
+"last": "Hickenlooper",
+"name": "Hickenlooper, John (Senator)",
+"title": "Periodic Transaction Report for 11/29/2026",
+"filed": "11/29/2026",
+"url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+"id": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+"paper": false,
+"rows": [
+{
+"#": "3",
+"Transaction Date": "11/09/2026",
+"Owner": "Spouse",
+"Ticker": "FWONK",
+"Asset Name": "Liberty Media Corporation - Series C Common Stock",
+"Asset Type": "Stock",
+"Type": "Sale (Partial)",
+"Amount": "$100,001 - $250,000",
+"Comment": "--"
+},
+{
+"#": "2",
+"Transaction Date": "11/04/2026",
+"Owner": "Spouse",
+"Ticker": "SIRI",
+"Asset Name": "SiriusXM Holdings Inc. - Common Stock",
+"Asset Type": "Stock",
+"Type": "Sale (Partial)",
+"Amount": "$50,001 - $100,000",
+"Comment": "Underlying asset of Fidelity Brokerage Account"
+},
+{
+"#": "1",
+"Transaction Date": "10/29/2026",
+"Owner": "Spouse",
+"Ticker": "SIRI",
+"Asset Name": "SiriusXM Holdings Inc. - Common Stock",
+"Asset Type": "Stock",
+"Type": "Sale (Full)",
+"Amount": "$100,001 - $250,000",
+"Comment": "Underyling asset of UBS Brokerage Account"
+}
+]
+},
 {
 "first": "Rand",
 "last": "Paul",
