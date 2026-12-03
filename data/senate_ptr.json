@@ -1,6 +1,117 @@
 {
-"updated": "2026-12-02T18:24Z",
+"updated": "2026-12-03T22:14Z",
 "reports": [
+{
+"first": "David H",
+"last": "McCormick",
+"name": "McCormick, David H. (Senator)",
+"title": "Periodic Transaction Report for 12/03/2026",
+"filed": "12/02/2026",
+"url": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+"id": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+"paper": false,
+"rows": [
+{
+"#": "9",
+"Transaction Date": "11/16/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "PENNSYLVANIA ST GO Rate/Coupon: 5% Matures: 2031-09-01",
+"Asset Type": "Municipal Security",
+"Type": "Purchase",
+"Amount": "$100,001 - $250,000",
+"Comment": "--"
+},
+{
+"#": "8",
+"Transaction Date": "11/10/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"Asset Type": "Stock",
+"Type": "Purchase",
+"Amount": "$250,001 - $500,000",
+"Comment": "--"
+},
+{
+"#": "7",
+"Transaction Date": "11/09/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"Asset Type": "Stock",
+"Type": "Purchase",
+"Amount": "$100,001 - $250,000",
+"Comment": "--"
+},
+{
+"#": "6",
+"Transaction Date": "11/05/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"Asset Type": "Stock",
+"Type": "Purchase",
+"Amount": "$100,001 - $250,000",
+"Comment": "--"
+},
+{
+"#": "5",
+"Transaction Date": "11/04/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "GS Managed Structured Note Strategy S&P 500 Linked Note",
+"Asset Type": "Stock",
+"Type": "Purchase",
+"Amount": "$250,001 - $500,000",
+"Comment": "--"
+},
+{
+"#": "4",
+"Transaction Date": "11/02/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "SPRINGFIELD TWP SCH DIST PA GO Rate/Coupon: 5% Matures: 2030-11-15",
+"Asset Type": "Municipal Security",
+"Type": "Sale (Full)",
+"Amount": "$500,001 - $1,000,000",
+"Comment": "--"
+},
+{
+"#": "3",
+"Transaction Date": "11/02/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "NORTHAMPTON CNTY PA GEN PURP A REV Rate/Coupon: 5% Matures: 2034-11-15",
+"Asset Type": "Municipal Security",
+"Type": "Sale (Full)",
+"Amount": "$250,001 - $500,000",
+"Comment": "--"
+},
+{
+"#": "2",
+"Transaction Date": "11/02/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "CORPUS CHRISTI TEX UTIL SYS REV Rate/Coupon: 5% Matures: 2029-07-15",
+"Asset Type": "Municipal Security",
+"Type": "Sale (Full)",
+"Amount": "$250,001 - $500,000",
+"Comment": "--"
+},
+{
+"#": "1",
+"Transaction Date": "11/02/2026",
+"Owner": "Spouse",
+"Ticker": "--",
+"Asset Name": "ALVIN TEX INDPT SCH DIST GO Rate/Coupon: 5% Matures: 2035-02-15",
+"Asset Type": "Municipal Security",
+"Type": "Sale (Full)",
+"Amount": "$250,001 - $500,000",
+"Comment": "--"
+}
+]
+},
 {
 "first": "John W",
 "last": "Hickenlooper",
@@ -6083,73 +6194,6 @@
 "Asset Name": "Texas Instruments Incorporated - Common Stock",
 "Asset Type": "Stock",
 "Type": "Sale (Full)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-}
-]
-},
-{
-"first": "Shelley M",
-"last": "Capito",
-"name": "Capito, Shelley Moore (Senator)",
-"title": "Periodic Transaction Report for 08/04/2026",
-"filed": "08/04/2026",
-"url": "https://efdsearch.senate.gov/search/view/ptr/60c01547-0cf9-46c6-9ce6-f0102f5941f6/",
-"id": "60c01547-0cf9-46c6-9ce6-f0102f5941f6",
-"paper": false,
-"rows": [
-{
-"#": "5",
-"Transaction Date": "07/21/2026",
-"Owner": "Spouse",
-"Ticker": "MSFT",
-"Asset Name": "Microsoft Corporation - Common Stock",
-"Asset Type": "Stock",
-"Type": "Sale (Partial)",
-"Amount": "$15,001 - $50,000",
-"Comment": "--"
-},
-{
-"#": "4",
-"Transaction Date": "07/21/2026",
-"Owner": "Spouse",
-"Ticker": "AAPL",
-"Asset Name": "Apple Inc. - Common Stock",
-"Asset Type": "Stock",
-"Type": "Sale (Partial)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "3",
-"Transaction Date": "07/21/2026",
-"Owner": "Spouse",
-"Ticker": "INTC",
-"Asset Name": "Intel Corporation - Common Stock",
-"Asset Type": "Stock",
-"Type": "Sale (Partial)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "2",
-"Transaction Date": "07/21/2026",
-"Owner": "Spouse",
-"Ticker": "KO",
-"Asset Name": "Coca-Cola Company (The) Common Stock",
-"Asset Type": "Stock",
-"Type": "Sale (Partial)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "1",
-"Transaction Date": "07/21/2026",
-"Owner": "Spouse",
-"Ticker": "CSCO",
-"Asset Name": "Cisco Systems, Inc. - Common Stock",
-"Asset Type": "Stock",
-"Type": "Sale (Partial)",
 "Amount": "$1,001 - $15,000",
 "Comment": "--"
 }
