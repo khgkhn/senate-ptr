@@ -1,6 +1,40 @@
 {
-"updated": "2026-12-04T11:37Z",
+"updated": "2026-12-05T04:38Z",
 "reports": [
+{
+"first": "Timothy P",
+"last": "Sheehy",
+"name": "Sheehy, Tim (Senator)",
+"title": "Periodic Transaction Report for 12/04/2026",
+"filed": "12/04/2026",
+"url": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+"id": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+"paper": false,
+"rows": [
+{
+"#": "2",
+"Transaction Date": "06/30/2026",
+"Owner": "Self",
+"Ticker": "--",
+"Asset Name": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical  (Mechanicsburg, PA) Description:  Healthcare Facilities",
+"Asset Type": "Non-Public Stock",
+"Type": "Purchase",
+"Amount": "$1,001 - $15,000",
+"Comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+},
+{
+"#": "1",
+"Transaction Date": "10/20/2026",
+"Owner": "Self",
+"Ticker": "--",
+"Asset Name": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC  (Louisville, KY) Description:  Joint Venture Healthcare Provider",
+"Asset Type": "Non-Public Stock",
+"Type": "Sale (Full)",
+"Amount": "$1,001 - $15,000",
+"Comment": "Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."
+}
+]
+},
 {
 "first": "David H",
 "last": "McCormick",
