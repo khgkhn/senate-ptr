@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T04:11Z",
+"updated": "2026-12-07T04:26Z",
 "reports": [
 {
 "first": "Timothy P",
@@ -4128,29 +4128,6 @@
 "Asset Type": "Municipal Security",
 "Type": "Sale (Full)",
 "Amount": "$1,001 - $15,000",
-"Comment": "--"
-}
-]
-},
-{
-"first": "Ron L",
-"last": "Wyden",
-"name": "Wyden, Ron (Senator)",
-"title": "Periodic Transaction Report for 08/09/2026",
-"filed": "08/08/2026",
-"url": "https://efdsearch.senate.gov/search/view/ptr/5ecc9b5c-07c1-4ec1-bd4a-2db759eff299/",
-"id": "5ecc9b5c-07c1-4ec1-bd4a-2db759eff299",
-"paper": false,
-"rows": [
-{
-"#": "1",
-"Transaction Date": "04/30/2025",
-"Owner": "Spouse",
-"Ticker": "-- AMCR",
-"Asset Name": "BERY - Berry Global Group, Inc. (Exchanged) Amcor plc Ordinary Shares (Received)",
-"Asset Type": "Stock",
-"Type": "Exchange",
-"Amount": "$100,001 - $250,000",
 "Comment": "--"
 }
 ]
