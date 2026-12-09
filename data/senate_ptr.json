@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T08:28Z",
+"updated": "2026-12-09T07:49Z",
 "reports": [
 {
 "first": "Thomas H",
@@ -4128,51 +4128,6 @@
 "Asset Type": "Municipal Security",
 "Type": "Purchase",
 "Amount": "$250,001 - $500,000",
-"Comment": "--"
-}
-]
-},
-{
-"first": "John",
-"last": "Fetterman",
-"name": "Fetterman, John (Senator)",
-"title": "Periodic Transaction Report for 08/10/2026",
-"filed": "08/10/2026",
-"url": "https://efdsearch.senate.gov/search/view/ptr/c993b04b-6773-47e2-9b61-ab5dfe9e68b1/",
-"id": "c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
-"paper": false,
-"rows": [
-{
-"#": "3",
-"Transaction Date": "07/24/2026",
-"Owner": "Child",
-"Ticker": "--",
-"Asset Name": "Freeport McMoran Rate/Coupon: 9.5% Matures: 2031-06-01",
-"Asset Type": "Corporate Bond",
-"Type": "Sale (Full)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "2",
-"Transaction Date": "07/24/2026",
-"Owner": "Child",
-"Ticker": "--",
-"Asset Name": "Hasbro Inc Note Rate/Coupon: 3.55% Matures: 2026-11-19",
-"Asset Type": "Corporate Bond",
-"Type": "Sale (Full)",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "1",
-"Transaction Date": "07/07/2026",
-"Owner": "Child",
-"Ticker": "--",
-"Asset Name": "Venus Tex Independent Sch Dist Rate/Coupon: 5.25% Matures: 2055-08-15",
-"Asset Type": "Municipal Security",
-"Type": "Sale (Full)",
-"Amount": "$1,001 - $15,000",
 "Comment": "--"
 }
 ]
