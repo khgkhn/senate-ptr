@@ -1,1 +1,1 @@
-{"ok": true, "at": "2026-12-12T12:25Z", "reports": 40}
+{"ok": false, "at": "2026-12-13T10:10Z", "error": "RuntimeError: HTTP 403 https://efdsearch.senate.gov/search/home/ '<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;efdsearch&#46;senate&#46;gov&#47;&#36;&#40;SERVE&#95;403&#41;&#'"}
