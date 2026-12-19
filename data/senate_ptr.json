@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T02:37Z",
+"updated": "2026-12-19T02:29Z",
 "reports": [
 {
 "first": "Alan",
@@ -3753,117 +3753,6 @@
 "id": "ec20cd93-6702-4a29-b3a6-983f4b17f365",
 "paper": true,
 "rows": []
-},
-{
-"first": "John",
-"last": "Boozman",
-"name": "Boozman, John (Senator)",
-"title": "Periodic Transaction Report for 05/14/2025 (Amendment 1)",
-"filed": "08/20/2026",
-"url": "https://efdsearch.senate.gov/search/view/ptr/f727289a-4d72-4c90-a3ea-63d5bcd23398/",
-"id": "f727289a-4d72-4c90-a3ea-63d5bcd23398",
-"paper": false,
-"rows": [
-{
-"#": "9",
-"Transaction Date": "04/16/2025",
-"Owner": "Joint",
-"Ticker": "UNH",
-"Asset Name": "Unitedhealth Group Inc",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "8",
-"Transaction Date": "04/16/2025",
-"Owner": "Joint",
-"Ticker": "ORCL",
-"Asset Name": "Oracle Corp",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "7",
-"Transaction Date": "04/22/2025",
-"Owner": "Joint",
-"Ticker": "MSFT",
-"Asset Name": "Microsoft Corp",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "6",
-"Transaction Date": "04/16/2025",
-"Owner": "Joint",
-"Ticker": "MSFT",
-"Asset Name": "Microsoft Corp",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "5",
-"Transaction Date": "04/15/2025",
-"Owner": "Joint",
-"Ticker": "META",
-"Asset Name": "Meta Platforms Inc",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "4",
-"Transaction Date": "04/09/2025",
-"Owner": "Joint",
-"Ticker": "HYG",
-"Asset Name": "iShares iBoxx $ High Yield Corporate Bond ETF",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "3",
-"Transaction Date": "04/08/2025",
-"Owner": "Joint",
-"Ticker": "COLPAL",
-"Asset Name": "COLGATE PALMOLIVE LTD.",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "2",
-"Transaction Date": "04/08/2025",
-"Owner": "Joint",
-"Ticker": "CBOE",
-"Asset Name": "Cboe Global Markets, Inc. Common Stock",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-},
-{
-"#": "1",
-"Transaction Date": "04/08/2025",
-"Owner": "Joint",
-"Ticker": "AVGO",
-"Asset Name": "Broadcom Inc. - Common Stock",
-"Asset Type": "Stock",
-"Type": "Purchase",
-"Amount": "$1,001 - $15,000",
-"Comment": "--"
-}
-]
 }
 ]
 }
