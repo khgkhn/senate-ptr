@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T02:29Z",
+"updated": "2026-12-20T02:10Z",
 "reports": [
 {
 "first": "Alan",
@@ -3742,17 +3742,6 @@
 "Comment": "--"
 }
 ]
-},
-{
-"first": "RICHARD ",
-"last": "BLUMENTHAL",
-"name": "Senator",
-"title": "Periodic Transaction Report for 08/21/2026",
-"filed": "08/21/2026",
-"url": "https://efdsearch.senate.gov/search/view/paper/ec20cd93-6702-4a29-b3a6-983f4b17f365/",
-"id": "ec20cd93-6702-4a29-b3a6-983f4b17f365",
-"paper": true,
-"rows": []
 }
 ]
 }
