@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T03:16Z",
+"updated": "2026-12-27T02:44Z",
 "reports": [
 {
 "first": "John",
@@ -3533,29 +3533,6 @@
 "id": "929216d5-5dbd-429c-858c-1e9332924627",
 "paper": true,
 "rows": []
-},
-{
-"first": "Christopher A",
-"last": "Coons",
-"name": "Coons, Chris (Senator)",
-"title": "Periodic Transaction Report for 08/28/2026",
-"filed": "08/28/2026",
-"url": "https://efdsearch.senate.gov/search/view/ptr/5a76ceb6-2d1d-4430-8a17-6512bcb402be/",
-"id": "5a76ceb6-2d1d-4430-8a17-6512bcb402be",
-"paper": false,
-"rows": [
-{
-"#": "1",
-"Transaction Date": "08/07/2026",
-"Owner": "Spouse",
-"Ticker": "--",
-"Asset Name": "W.L. Gore & Associates, Inc. Company: W.L. Gore & Associates, Inc.  (Newark, Delaware) Description:  Advanced materials manufacturing",
-"Asset Type": "Non-Public Stock",
-"Type": "Sale (Partial)",
-"Amount": "$100,001 - $250,000",
-"Comment": "--"
-}
-]
 }
 ]
 }
